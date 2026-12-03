@@ -67,6 +67,11 @@ ln -s ~/.claude/rigor-dushno/skills/dushno ~/.claude/skills/dushno
 
 The skill injects behavioral instructions into the conversation context. Claude adjusts its communication style — not its expertise. At level 0, it still writes correct code; it just doesn't question your approach. At level 10, it still writes the code — but only after a thorough interrogation.
 
+## Articles
+
+- [Rigor Dial - a volume knob for AI assistant criticism](https://futurecraft.pro/blog/rigor-dial-claude-code-challenge-level/): Why a challenge dial for Claude Code, and how to pick the level.
+- In Russian: [Rigor Dial - ручка громкости для критичности AI-ассистента](https://futurecraft.pro/ru/blog/rigor-dial-claude-code-challenge-level/)
+
 ## License
 
 MIT
